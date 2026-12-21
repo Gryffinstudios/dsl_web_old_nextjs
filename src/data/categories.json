@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Agricultural Implements",
+  "slug": "agricultural-implements",
+  "path": "/product-category/agricultural-implements/",
+  "image": null,
+  "children": []
+ },
+ {
+  "name": "All Vehicles",
+  "slug": "all-vehicles",
+  "path": "/product-category/all-vehicles/",
+  "image": null,
+  "children": [
+   {
+    "name": "Batteries",
+    "slug": "batteries-all-vehicles",
+    "path": "/product-category/all-vehicles/batteries-all-vehicles/",
+    "image": null
+   },
+   {
+    "name": "Bearing System",
+    "slug": "bearing-system-all-vehicles",
+    "path": "/product-category/all-vehicles/bearing-system-all-vehicles/",
+    "image": null
+   },
+   {
+    "name": "Body System",
+    "slug": "body-system",
+    "path": "/product-category/all-vehicles/body-system/",
+    "image": null
+   },
+   {
+    "name": "Brakes System",
+    "slug": "brakes-system",
+    "path": "/product-category/all-vehicles/brakes-system/",
+    "image": null
+   },
+   {
+    "name": "Electrical System",
+    "slug": "electrical-system-all-vehicles",
+    "path": "/product-category/all-vehicles/electrical-system-all-vehicles/",
+    "image": null
+   },
+   {
+    "name": "Engine System",
+    "slug": "engine-system",
+    "path": "/product-category/all-vehicles/engine-system/",
+    "image": null
+   },
+   {
+    "name": "Others",
+    "slug": "others",
+    "path": "/product-category/all-vehicles/others/",
+    "image": null
+   },
+   {
+    "name": "Steering & Suspension",
+    "slug": "steering-suspension",
+    "path": "/product-category/all-vehicles/steering-suspension/",
+    "image": null
+   },
+   {
+    "name": "Transmission System",
+    "slug": "transmission-system",
+    "path": "/product-category/all-vehicles/transmission-system/",
+    "image": null
+   }
+  ]
+ },
+ {
+  "name": "Industrial Batteries",
+  "slug": "industrial-batteries",
+  "path": "/product-category/industrial-batteries/",
+  "image": null,
+  "children": []
+ },
+ {
+  "name": "Motorbikes",
+  "slug": "motorbikes",
+  "path": "/product-category/motorbikes/",
+  "image": null,
+  "children": [
+   {
+    "name": "Body & Interior System",
+    "slug": "body-interior-system",
+    "path": "/product-category/motorbikes/body-interior-system/",
+    "image": null
+   },
+   {
+    "name": "Electrical System",
+    "slug": "electrical-system-motorbikes",
+    "path": "/product-category/motorbikes/electrical-system-motorbikes/",
+    "image": null
+   },
+   {
+    "name": "Engine System",
+    "slug": "engine-system-motorbikes",
+    "path": "/product-category/motorbikes/engine-system-motorbikes/",
+    "image": null
+   },
+   {
+    "name": "Service Parts",
+    "slug": "service-parts",
+    "path": "/product-category/motorbikes/service-parts/",
+    "image": null
+   }
+  ]
+ },
+ {
+  "name": "Power & Hand Tools",
+  "slug": "power-hand-tools",
+  "path": "/product-category/power-hand-tools/",
+  "image": null,
+  "children": [
+   {
+    "name": "Air Tools",
+    "slug": "air-tools",
+    "path": "/product-category/power-hand-tools/air-tools/",
+    "image": null
+   },
+   {
+    "name": "Generators",
+    "slug": "generators",
+    "path": "/product-category/power-hand-tools/generators/",
+    "image": null
+   },
+   {
+    "name": "Hand Tools",
+    "slug": "hand-tools",
+    "path": "/product-category/power-hand-tools/hand-tools/",
+    "image": null
+   },
+   {
+    "name": "Home & Garden",
+    "slug": "home-garden",
+    "path": "/product-category/power-hand-tools/home-garden/",
+    "image": null
+   },
+   {
+    "name": "Power Tools",
+    "slug": "power-tools",
+    "path": "/product-category/power-hand-tools/power-tools/",
+    "image": null
+   },
+   {
+    "name": "Safety Products",
+    "slug": "safety-products",
+    "path": "/product-category/power-hand-tools/safety-products/",
+    "image": null
+   },
+   {
+    "name": "Small Construction Equipments",
+    "slug": "small-construction-equipments",
+    "path": "/product-category/power-hand-tools/small-construction-equipments/",
+    "image": null
+   },
+   {
+    "name": "Water pumps",
+    "slug": "water-pumps",
+    "path": "/product-category/power-hand-tools/water-pumps/",
+    "image": null
+   },
+   {
+    "name": "Welding Machines",
+    "slug": "welding-machines",
+    "path": "/product-category/power-hand-tools/welding-machines/",
+    "image": null
+   }
+  ]
+ },
+ {
+  "name": "Renewable Energy",
+  "slug": "renewable-energy",
+  "path": "/product-category/renewable-energy/",
+  "image": null,
+  "children": [
+   {
+    "name": "Panel",
+    "slug": "panel",
+    "path": "/product-category/renewable-energy/panel/",
+    "image": null
+   }
+  ]
+ }
+]
