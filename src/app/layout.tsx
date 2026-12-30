@@ -6,9 +6,6 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SITE_URL, company, socials } from "@/data/site";
 
-// Every page is prerendered at build time; nothing here reads the request.
-export const ensureStatic = "navigation";
-
 const archivo = Archivo({ subsets: ["latin"], variable: "--font-archivo", display: "swap" });
 
 const description =

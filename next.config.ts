@@ -10,8 +10,6 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   output: "standalone",
-  cacheComponents: true,
-  partialPrefetching: true,
   trailingSlash: true,
   poweredByHeader: false,
   // Footer copyright year, fixed at build time so pages stay fully static.

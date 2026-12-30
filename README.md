@@ -2,7 +2,7 @@
 
 A rebuild of the dsl corporate site (previously WordPress + Elementor) as a fast, fully static Next.js app. The design follows the original site, with its content cleaned up.
 
-- **Next.js 16** (App Router, Cache Components) with **React 19** and **Tailwind CSS 4**
+- **Next.js 16** (App Router) with **React 19** and **Tailwind CSS 4**
 - Every page is prerendered at build time (133 routes), including 77 brand pages and 29 product-category pages
 - All images are responsive **WebP**, generated from the originals by `scripts/optimize-images.mjs`
 - No CMS or database: content lives in `src/data/`
